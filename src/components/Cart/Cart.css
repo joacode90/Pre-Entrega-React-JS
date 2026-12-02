@@ -1,7 +1,6 @@
 .cart-container {
     display: flex;
     flex-direction: column;
-
     align-items: center;
 }
 
@@ -14,8 +13,9 @@
 }
 
 .empty-cart {
-    font-size: 2rem;
-    padding: 1rem;
+    font-size: 1.5rem;
+    color: var(--text-secondary);
+    padding: 1.5rem 1rem;
 }
 
 .cart-actions {
@@ -26,4 +26,55 @@
 .cart-actions p {
     font-size: 2rem;
     padding: 1rem;
+}
+
+/* Estilo del texto "TOTAL A PAGAR" en CartSummary */
+.cart-container>p:not(.empty-cart) {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text);
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 0.9rem 1.8rem;
+    border-radius: 12px;
+    margin: 0.5rem 0 1.25rem;
+}
+
+/* Estilo unificado para todos los botones del carrito (Eliminar, Finalizar compra y Volver) */
+.cart-container .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.95rem 1.6rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--primary);
+    color: #fdfbf7;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(61, 53, 46, 0.18);
+    transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.cart-container .btn:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(61, 53, 46, 0.24);
+}
+
+.cart-container .btn:active {
+    transform: translateY(0);
+}
+
+/* Toque sutil para diferenciar "Eliminar" manteniendo la misma paleta cálida */
+.cart-container .btn.bg-delete {
+    background-color: #a64b3a;
+    /* Terracota cálido que combina con el beige */
+}
+
+.cart-container .btn.bg-delete:hover {
+    background-color: #8f3d2e;
 }

@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg-page: #fbf9f5;
+    /* Fondo crema muy suave para el cuerpo */
+    --surface: #f4efe6;
+    /* Beige cálido de Header y Footer */
+    --border: #e3dacb;
+    /* Borde arena */
+    --primary: #8c6844;
+    /* Tono tostado principal */
+    --primary-hover: #9c7a54;
+    /* Tono tostado claro al pasar el cursor */
+    --text: #3d352e;
+    /* Marrón carbón cálido */
+    --text-secondary: #6e6256;
+    /* Marrón medio para textos secundarios */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text);
+    text-align: center;
+    line-height: 1.6;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Asegura que inputs, botones y selects hereden la misma tipografía */
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+/* Centra el contenedor principal de las páginas entre Header y Footer */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+}

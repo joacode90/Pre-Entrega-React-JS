@@ -1,6 +1,11 @@
 .detail-wrapper {
-    max-width: 20rem;
+    max-width: 24rem;
+    /* Un poco más ancho para que luzca mejor el detalle */
     margin: auto;
+}
+
+.detail-wrapper .card {
+    width: 100%;
 }
 
 .detail-wrapper .card p:first-of-type {
@@ -8,4 +13,29 @@
     overflow: visible;
     line-clamp: unset;
     -webkit-box-orient: initial;
+}
+
+/* Botón más grande y con estética a juego */
+.detail-wrapper .btn {
+    padding: 0.95rem 1.6rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--primary);
+    color: #fdfbf7;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(61, 53, 46, 0.18);
+    transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.detail-wrapper .btn:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(61, 53, 46, 0.24);
+}
+
+.detail-wrapper .btn:active {
+    transform: translateY(0);
 }
