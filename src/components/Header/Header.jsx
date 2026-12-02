@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logo from '../../assets/react.svg';
+import logo from '../../assets/logo.png';
 import { Nav } from "../Nav/Nav";
 import './Header.css';
 
