@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom"
 import { ItemDetail } from "../ItemDetail/ItemDetail";
+import { getProductById } from "../../services/productsServices";
 
 export const ItemDetailContainer = () => {
     const { id } = useParams();
@@ -12,7 +13,8 @@ export const ItemDetailContainer = () => {
         setItemDetail(null);
         setLoading(true);
         setError(null);
-        fetch('/data/products.json')
+        //fetch('/data/products.json')
+        getProductById(id)
             .then((res) => res.json())
             .then(data => {
                 const item = data.find((product) => String(product.id) === id);
