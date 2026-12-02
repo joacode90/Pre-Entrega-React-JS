@@ -13,19 +13,24 @@ export const ItemDetailContainer = () => {
         setItemDetail(null);
         setLoading(true);
         setError(null);
-        //fetch('/data/products.json')
+        // 
         getProductById(id)
-            .then((res) => res.json())
-            .then(data => {
-                const item = data.find((product) => String(product.id) === id);
-                if (item) {
-                    setItemDetail(item);
-                    return;
-                }
-                throw new Error('Elemento no encontrado');
-            })
+            .then((data) => setItemDetail(data))
             .catch((error) => setError(error.message))
             .finally(() => setLoading(false));
+
+        // const fetchProduct = async () => {
+        //     try {
+        //         const data = await getProductById(id);
+        //         setItemDetail(data);
+        //     } catch (error) {
+        //         setErrors(error.message);
+        //     } finally {
+        //         setLoading(false);
+        //     }
+        // };
+        // fetchProduct();
+
     }, [id]);
 
 
