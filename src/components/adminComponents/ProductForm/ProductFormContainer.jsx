@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { ProductFormUI } from "./ProductFormUI";
 import { validateProduct } from "../../../utils/validateProduct";
 import { uploadImage } from "../../../services/uploadImage";
-import { createProduct } from "../../../services/productsService";
+import { createProduct } from "../../../services/productsServices";
 import "./ProductFormContainer.css";
 
 export const ProductFormContainer = () => {
